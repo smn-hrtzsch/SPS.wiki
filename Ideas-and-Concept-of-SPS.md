@@ -32,5 +32,6 @@ The Project Sport Prediction System (SPS) is a system, which will include the fo
 
 ## UML-Class-Diagram
 
-<img width="1130" alt="Bildschirmfoto 2024-06-28 um 08 52 11" src="https://github.com/smn-hrtzsch/SPS/assets/77014872/622343eb-f3c1-4f49-bb3c-f87eafb558bb">
+![image](https://github.com/smn-hrtzsch/SPS/assets/77014872/457cd84f-53ec-4941-b5c7-75ba25be9c75)
+
 
