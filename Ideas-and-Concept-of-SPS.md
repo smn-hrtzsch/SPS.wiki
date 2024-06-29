@@ -13,7 +13,7 @@ The Project Sport Prediction System (SPS) is a system, which will include the fo
 - members can choose from a variety of sport events (once they were added)
   - when a member wants to add a sport event, a list with all possible events will appear
 - actual prediction procedure will be handled with graphical user interface if possible
-- prediction game can extended to several members, who will be competing with each other
+- prediction game can extend to several members, who will be competing with each other
 
 ### Interaction within the system
 
