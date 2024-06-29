@@ -7,7 +7,7 @@ The Project Sport Prediction System (SPS) is a system, which will include the fo
 ### Interaction User-System
 
 - perform the possibility of predicting big sport events (e.g. Euros 2024)
-- tool to calculate the score of members based on the actual result
+- setting a tool to calculate the score of members based on the actual result
 - establishing a prediction notification via email everyday in the morning
   - every match, which needs to be predicted will be listed in the email
 - members can choose from a variety of sport events (once they were added)
